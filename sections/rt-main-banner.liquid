@@ -202,25 +202,20 @@
   }
 
   @media (min-width: 750px) {
-    .rt-main-banner-slide {
-      min-height: 720px;
-    }
-
     .rt-main-banner-media {
-      position: absolute;
-      inset: 0;
+      position: relative;
     }
 
     .rt-main-banner-media picture,
     .rt-main-banner-media img {
-      height: 100%;
-      object-fit: cover;
+      height: auto;
+      object-fit: contain;
     }
 
     .rt-main-banner rt-swiper .swiper,
     .rt-main-banner rt-swiper .swiper-wrapper,
     .rt-main-banner rt-swiper .swiper-slide {
-      min-height: 720px;
+      height: auto;
     }
 
     .rt-main-banner-copy .rt-container {
