@@ -364,7 +364,7 @@
         "description_j3bkJd": {
           "type": "description",
           "settings": {
-            "text_color": "#A6A6A6",
+            "text_color": "#a6a6a6",
             "text": "Take a closer look at temperature patterns along window frames, edges, and joints."
           }
         },
@@ -405,7 +405,7 @@
         "description_tXcfKt": {
           "type": "description",
           "settings": {
-            "text_color": "#A6A6A6",
+            "text_color": "#a6a6a6",
             "text": "Set high and low temperature limits. When an alert is triggered, EX10 automatically captures a thermal image for review."
           }
         },
@@ -446,15 +446,15 @@
         "description_6c3YEA": {
           "type": "description",
           "settings": {
-            "text_color": "#A6A6A6",
+            "text_color": "#a6a6a6",
             "text": "Review all three readings on the 2.8-inch display."
           }
         },
         "application_block_Nkgp88": {
           "type": "application-block",
           "settings": {
-            "icon": "shopify://shop_images/Scan_ada1c606-cd65-4d93-8312-f62e597e4a64.png",
-            "title": "256×192 Native Resolution",
+            "icon": "shopify://shop_images/Settings.png",
+            "title": "3 Custom Spots",
             "title_color": "{{ settings.color_palette.background }}",
             "text": "",
             "text_color": "#595959"
@@ -463,7 +463,7 @@
         "application_block_irH8rf": {
           "type": "application-block",
           "settings": {
-            "icon": "shopify://shop_images/UpScale.png",
+            "icon": "shopify://shop_images/UpScale_4807caed-dfd3-4dd6-89dd-f65114351d2c.png",
             "title": "Up to 512×384 NUR",
             "title_color": "{{ settings.color_palette.background }}",
             "text": "",
@@ -473,7 +473,7 @@
         "application_block_6zFUQT": {
           "type": "application-block",
           "settings": {
-            "icon": "shopify://shop_images/Scan.png",
+            "icon": "shopify://shop_images/Frame_2117130684.png",
             "title": "56°×42° Wide FOV",
             "title_color": "{{ settings.color_palette.background }}",
             "text": "",
@@ -499,7 +499,7 @@
       "name": "rt-icons-with-text",
       "settings": {
         "background_color": "{{ settings.color_palette.foreground }}",
-        "block_background_color": "#1A1A1A",
+        "block_background_color": "#1a1a1a",
         "is_center": true,
         "padding_top_mobile": 80,
         "padding_bottom_mobile": 96,
@@ -673,8 +673,8 @@
         "description_PXjYUR": {
           "type": "description",
           "settings": {
-            "text_color": "#A6A6A6",
-            "text_color_mobile": "#A6A6A6",
+            "text_color": "#a6a6a6",
+            "text_color_mobile": "#a6a6a6",
             "text": "Save inspection photos and videos to 8 GB of built-in storage and review them later."
           }
         },
