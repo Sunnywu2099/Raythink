@@ -10,7 +10,22 @@
 
   assign text_align = ss.text_align | default: 'left'
   assign text_align_mobile = ss.text_align_mobile | default: 'left'
+  assign pt_mobile = ss.padding_top_mobile | default: 0
+  assign pb_mobile = ss.padding_bottom_mobile | default: 0
+  assign pt_desktop = ss.padding_top_desktop | default: 0
+  assign pb_desktop = ss.padding_bottom_desktop | default: 0
 -%}
+
+{%- capture container_padding -%}
+  style="
+    {% render 'rt-section-padding',
+      section_pt_mobile: pt_mobile,
+      section_pb_mobile: pb_mobile,
+      section_pt_desktop: pt_desktop,
+      section_pb_desktop: pb_desktop
+    %}
+  "
+{%- endcapture -%}
 
 {% style %}
   #shopify-section-{{ section.id }} .rt-banner-full-width{
@@ -37,14 +52,13 @@
     gap: 16px;
   }
   #shopify-section-{{ section.id }} .rt-banner-full-width-image{
-    max-width: 300px;
+    max-width: 327px;
     margin: 0 auto;
   }
   #shopify-section-{{ section.id }} .rt-banner-full-width-image-note{
       text-align: left;
       font-size: 12px;
       margin-top: 8px;
-      color: #ffffff;
   }
   #shopify-section-{{ section.id }} .rt-banner-sell-points{
     list-style: none;
@@ -64,11 +78,22 @@
     width: 48px;
     height: 48px;
     border-radius: 50%;
-    background: #ffffff;
+    background: var(--sell-point-icon-bg, #ffffff);
     display: flex;
     align-items: center;
     justify-content: center;
     box-shadow: 0 2px 8px rgb(36 88 167 / 10%);
+  }
+  #shopify-section-{{ section.id }} .rt-banner-sell-points--plain-icon .rt-banner-sell-point__icon{
+    flex-basis: 50px;
+    width: 50px;
+    height: 50px;
+    background: transparent;
+    box-shadow: none;
+  }
+  #shopify-section-{{ section.id }} .rt-banner-sell-points--plain-icon .rt-banner-sell-point__icon img{
+    width: 50px;
+    height: 50px;
   }
   #shopify-section-{{ section.id }} .rt-banner-sell-point__icon img{
     width: 32px;
@@ -77,14 +102,12 @@
   }
   #shopify-section-{{ section.id }} .rt-banner-sell-point__title{
     margin: 0;
-    color: #ffffff;
     font-size: 28px;
     line-height: 32px;
     font-weight: 700;
   }
   #shopify-section-{{ section.id }} .rt-banner-sell-point__text{
     margin: 0;
-    color: #C3C9D1;
     font-size: 14px;
     line-height: 18px;
   }
@@ -105,11 +128,8 @@
       gap: 16px;
     }
     #shopify-section-{{ section.id }} .rt-banner-full-width-image{
-      max-width: 390px;
+      max-width: 572px;
       margin: 28px 0 0px;
-    }
-    #shopify-section-{{ section.id }} .rt-banner-full-width-image-note{
-      color: rgba(0, 0, 0, .65);
     }
     #shopify-section-{{ section.id }} .rt-banner-sell-points{
       margin-top: 40px;
@@ -130,11 +150,9 @@
     #shopify-section-{{ section.id }} .rt-banner-sell-point__title{
       font-size: 32px;
       line-height: 36px;
-      color: #2458a7;
     }
     #shopify-section-{{ section.id }} .rt-banner-sell-point__text{
       margin: 2px 0 0;
-      color: #595959;
     }
   }
 {% endstyle %}
@@ -144,83 +162,113 @@
   class="rt-section rt-banner-full-width"
   style="--rt-section-bg-color: {{ bg_color }};"
 >
-  <div class="rt-banner-full-width-banner">
-    {% render 'rt-image2picture', image_desktop: ss.banner_desktop, image_mobile: ss.banner_mobile, loading: 'lazy' %}
-  </div>
+  <div class="rt-ss-padding" {{ container_padding }}>
+    <div class="rt-banner-full-width-banner">
+      {% render 'rt-image2picture', image_desktop: ss.banner_desktop, image_mobile: ss.banner_mobile, loading: 'lazy' %}
+    </div>
 
-  <div class="rt-banner-full-width-text rt-container">
-    <div class="rt-banner-full-width-text-content">
-      {% for block in section.blocks %}
-        {% case block.type %}
-          {% when 'title' %}
-            {% render 'rt-heading',
-              variant: 'title',
-              text: block.settings.text,
-              color: block.settings.text_color,
-              color_mobile: block.settings.text_color_mobile
-            %}
-          {% when 'description' %}
-            {% render 'rt-heading',
-              variant: 'subtitle',
-              text: block.settings.text,
-              color: block.settings.text_color,
-              color_mobile: block.settings.text_color_mobile
-            %}
-          {% when 'image' %}
-            <div class="rt-banner-full-width-image">
-              <div class="wrapper">
-                {% render 'rt-image2picture',
-                  image_desktop: block.settings.image_desktop,
-                  image_mobile: block.settings.image_mobile,
-                  loading: 'lazy'
-                %}
-              </div>
-              <div class="rt-banner-full-width-image-note">
-                {{ block.settings.note }}
-              </div>
-            </div>
-          {% when 'sell_points' %}
-            {% liquid
-              assign has_sell_point = false
-              if block.settings.icon_1 != blank or block.settings.icon_2 != blank or block.settings.icon_3 != blank
-                assign has_sell_point = true
-              endif
-            %}
-            {% if has_sell_point %}
-              <ul class="rt-banner-sell-points" {{ block.shopify_attributes }}>
-                {% for index in (1..3) %}
-                  {% liquid
-                    assign icon_key = 'icon_' | append: index
-                    assign title_key = 'title_' | append: index
-                    assign text_key = 'text_' | append: index
-                    assign point_icon = block.settings[icon_key]
-                    assign point_title = block.settings[title_key]
-                    assign point_text = block.settings[text_key]
+    <div class="rt-banner-full-width-text rt-container">
+      <div class="rt-banner-full-width-text-content">
+        {% for block in section.blocks %}
+          {% case block.type %}
+            {% when 'title' %}
+              {% render 'rt-heading',
+                variant: 'title',
+                text: block.settings.text,
+                color: block.settings.text_color,
+                color_mobile: block.settings.text_color_mobile
+              %}
+            {% when 'description' %}
+              {% render 'rt-heading',
+                variant: 'subtitle',
+                text: block.settings.text,
+                color: block.settings.text_color,
+                color_mobile: block.settings.text_color_mobile
+              %}
+            {% when 'image' %}
+              <div class="rt-banner-full-width-image">
+                <div class="wrapper">
+                  {% render 'rt-image2picture',
+                    image_desktop: block.settings.image_desktop,
+                    image_mobile: block.settings.image_mobile,
+                    loading: 'lazy'
                   %}
-                  {% if point_icon != blank %}
-                    <li class="rt-banner-sell-point">
-                      <span class="rt-banner-sell-point__icon">
-                        {{
-                          point_icon
-                          | image_url: width: 144
-                          | image_tag: loading: 'lazy', widths: '72, 144', sizes: '64px', alt: point_title
-                        }}
-                      </span>
-                      <div class="rt-banner-sell-point__body">
-                        {% if point_title != blank %}
-                          <p class="rt-banner-sell-point__title">{{ point_title | escape }}</p>
-                        {% endif %}
-                        {% if point_text != blank %}
-                          <p class="rt-banner-sell-point__text">{{ point_text | escape }}</p>
-                        {% endif %}
-                      </div>
-                    </li>
-                  {% endif %}
-                {% endfor %}
-              </ul>
-            {% endif %}
-        {% endcase %}
-      {% endfor %}
+                </div>
+                <div
+                  class="rt-banner-full-width-image-note"
+                  style="color: {{ block.settings.note_color | default: '#595959' }};"
+                >
+                  {{ block.settings.note }}
+                </div>
+              </div>
+            {% when 'sell_points' %}
+              {% liquid
+                assign has_sell_point = false
+                if block.settings.icon_1 != blank or block.settings.icon_2 != blank or block.settings.icon_3 != blank
+                  assign has_sell_point = true
+                endif
+              %}
+              {% if has_sell_point %}
+                {% liquid
+                  assign title_color = block.settings.title_color | default: '#2458a7'
+                  assign title_color_mobile = block.settings.title_color_mobile | default: '#ffffff'
+                  assign text_color = block.settings.text_color | default: '#595959'
+                  assign text_color_mobile = block.settings.text_color_mobile | default: '#C3C9D1'
+                  assign icon_background_color = block.settings.icon_background_color | default: '#ffffff'
+                  assign show_icon_background = true
+                  if block.settings.icon_background == false
+                    assign show_icon_background = false
+                  endif
+                %}
+                <ul
+                  class="rt-banner-sell-points{% unless show_icon_background %} rt-banner-sell-points--plain-icon{% endunless %}"
+                  style="--sell-point-icon-bg: {{ icon_background_color }};"
+                  {{ block.shopify_attributes }}
+                >
+                  {% for index in (1..3) %}
+                    {% liquid
+                      assign icon_key = 'icon_' | append: index
+                      assign title_key = 'title_' | append: index
+                      assign text_key = 'text_' | append: index
+                      assign point_icon = block.settings[icon_key]
+                      assign point_title = block.settings[title_key]
+                      assign point_text = block.settings[text_key]
+                    %}
+                    {% if point_icon != blank %}
+                      <li class="rt-banner-sell-point">
+                        <span class="rt-banner-sell-point__icon">
+                          {{
+                            point_icon
+                            | image_url: width: 144
+                            | image_tag: loading: 'lazy', widths: '72, 144', sizes: '64px', alt: point_title
+                          }}
+                        </span>
+                        <div class="rt-banner-sell-point__body">
+                          {% if point_title != blank %}
+                            <p
+                              class="rt-banner-sell-point__title rt-color-mobile"
+                              style="--color-text: {{ title_color }}; --color-text-mobile: {{ title_color_mobile }};"
+                            >
+                              {{ point_title | escape }}
+                            </p>
+                          {% endif %}
+                          {% if point_text != blank %}
+                            <p
+                              class="rt-banner-sell-point__text rt-color-mobile"
+                              style="--color-text: {{ text_color }}; --color-text-mobile: {{ text_color_mobile }};"
+                            >
+                              {{ point_text | escape }}
+                            </p>
+                          {% endif %}
+                        </div>
+                      </li>
+                    {% endif %}
+                  {% endfor %}
+                </ul>
+              {% endif %}
+          {% endcase %}
+        {% endfor %}
+      </div>
     </div>
   </div>
 </div>
@@ -414,6 +462,12 @@
           "id": "note",
           "label": "备注",
           "default": "*PC Software is compatible with Windows only"
+        },
+        {
+          "type": "color",
+          "id": "note_color",
+          "label": "备注颜色",
+          "default": "#595959"
         }
       ]
     },
@@ -422,6 +476,51 @@
       "name": "卖点",
       "limit": 1,
       "settings": [
+        {
+          "type": "header",
+          "content": "字体颜色"
+        },
+        {
+          "type": "color",
+          "id": "title_color",
+          "label": "标题颜色",
+          "default": "#2458a7"
+        },
+        {
+          "type": "color",
+          "id": "title_color_mobile",
+          "label": "标题颜色（移动端）",
+          "default": "#ffffff"
+        },
+        {
+          "type": "color",
+          "id": "text_color",
+          "label": "内容颜色",
+          "default": "#595959"
+        },
+        {
+          "type": "color",
+          "id": "text_color_mobile",
+          "label": "内容颜色（移动端）",
+          "default": "#C3C9D1"
+        },
+        {
+          "type": "header",
+          "content": "图标背景"
+        },
+        {
+          "type": "checkbox",
+          "id": "icon_background",
+          "label": "显示图标背景",
+          "default": true
+        },
+        {
+          "type": "color",
+          "id": "icon_background_color",
+          "label": "图标背景颜色",
+          "default": "#ffffff",
+          "visible_if": "{{ block.settings.icon_background == true }}"
+        },
         {
           "type": "image_picker",
           "id": "icon_1",
