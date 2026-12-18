@@ -501,9 +501,9 @@
         "background_color": "{{ settings.color_palette.foreground }}",
         "block_background_color": "#1a1a1a",
         "is_center": true,
-        "padding_top_mobile": 80,
+        "padding_top_mobile": 0,
         "padding_bottom_mobile": 96,
-        "padding_top_desktop": 120,
+        "padding_top_desktop": 0,
         "padding_bottom_desktop": 160
       }
     },
