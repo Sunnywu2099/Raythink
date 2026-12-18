@@ -800,11 +800,12 @@
           "type": "title",
           "settings": {
             "text_color": "{{ settings.color_palette.foreground }}",
-            "text": "See Heat Your Way."
+            "text": "6 Thermal Palettes for Different Scenarios"
           }
         },
         "description_wDprkU": {
           "type": "description",
+          "disabled": true,
           "settings": {
             "text_color": "#595959",
             "text": "Choose from 6 color palettes to highlight temperature differences and improve visibility across various inspection scenarios."
