@@ -390,6 +390,45 @@
         "padding_bottom_desktop": 120
       }
     },
+    "rt_full_banner_wbHQjV": {
+      "type": "rt-full-banner",
+      "blocks": {
+        "title_wkmE3P": {
+          "type": "title",
+          "settings": {
+            "text_color": "{{ settings.color_palette.background }}",
+            "text": "See Where Temperatures Change"
+          }
+        },
+        "description_CwbWLe": {
+          "type": "description",
+          "settings": {
+            "text_color": "#A6A6A6",
+            "text": "Handheld Thermal Imaging for Everyday Inspections"
+          }
+        },
+        "full_banner_block_BMkM6E": {
+          "type": "full-banner-block",
+          "settings": {
+            "image": "shopify://shop_images/6-PC.png",
+            "image_mobile": "shopify://shop_images/EX10__IP54_2m.png"
+          }
+        }
+      },
+      "block_order": [
+        "title_wkmE3P",
+        "description_CwbWLe",
+        "full_banner_block_BMkM6E"
+      ],
+      "name": "rt-full-banner",
+      "settings": {
+        "background_color": "{{ settings.color_palette.foreground }}",
+        "padding_top_mobile": 32,
+        "padding_bottom_mobile": 80,
+        "padding_top_desktop": 64,
+        "padding_bottom_desktop": 120
+      }
+    },
     "rt_text_with_image_2_nQ9JHk": {
       "type": "rt-text-with-image-2",
       "blocks": {
@@ -1059,6 +1098,7 @@
     "rt_icons_with_text_gjiinE",
     "rt_banner_full_width_zpVHrn",
     "rt_banner_full_width_WHMPDi",
+    "rt_full_banner_wbHQjV",
     "rt_grid_p8xYMw",
     "rt_whatsinbox_DEYP9w",
     "rt_specification",
