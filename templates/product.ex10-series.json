@@ -1,0 +1,1212 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "rt-product-information",
+      "blocks": {
+        "media-gallery": {
+          "type": "_rt-product-media-gallery",
+          "static": true,
+          "settings": {
+            "zoom": true,
+            "video_loop": false
+          },
+          "blocks": {}
+        },
+        "product-details": {
+          "type": "_rt-product-details",
+          "static": true,
+          "settings": {
+            "width": "fill",
+            "custom_width": 100,
+            "width_mobile": "fill",
+            "custom_width_mobile": 100,
+            "height": "fit",
+            "details_position": "flex-start",
+            "gap": 48,
+            "sticky_details_desktop": false,
+            "background_media": "none",
+            "background_color": "",
+            "video_position": "cover",
+            "background_image_position": "cover",
+            "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_color": "",
+            "border_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0
+          },
+          "blocks": {
+            "rt_summary": {
+              "type": "_rt-product-summary",
+              "settings": {
+                "reviews_link": ""
+              },
+              "blocks": {}
+            },
+            "rt_features": {
+              "type": "_rt-product-features",
+              "settings": {
+                "show_learn_more": true
+              },
+              "blocks": {
+                "feature_1": {
+                  "type": "_rt-product-icon-text",
+                  "settings": {
+                    "text": "AI Super Resolution: See more detail with up to 640 × 480 resolution and 15× digital zoom.",
+                    "icon": "official",
+                    "round_icon": false,
+                    "return_days": 30
+                  },
+                  "blocks": {}
+                },
+                "feature_2": {
+                  "type": "_rt-product-icon-text",
+                  "settings": {
+                    "text": "Smart AI HVAC Mode: Easily spot temperature differences with AI-assisted HVAC inspections.",
+                    "icon": "official",
+                    "round_icon": false,
+                    "return_days": 30
+                  },
+                  "blocks": {}
+                },
+                "feature_3": {
+                  "type": "_rt-product-icon-text",
+                  "settings": {
+                    "text": "Plug & Play: Turn your compatible USB-C smartphone into a thermal camera in seconds.",
+                    "icon": "official",
+                    "round_icon": false,
+                    "return_days": 30
+                  },
+                  "blocks": {}
+                },
+                "feature_4": {
+                  "type": "_rt-product-icon-text",
+                  "settings": {
+                    "text": "Everyday Home Inspections: Check heat loss, insulation gaps, and overheating components with ease.",
+                    "icon": "official",
+                    "round_icon": false,
+                    "return_days": 30
+                  },
+                  "blocks": {}
+                },
+                "rt_product_icon_text_xhnfFk": {
+                  "type": "_rt-product-icon-text",
+                  "name": "t:rt_product.icon_text",
+                  "settings": {
+                    "text": "Wide Temperature Range: Measure from -20°C to 550°C (-4°F to 1022°F).",
+                    "icon": "official",
+                    "round_icon": false,
+                    "return_days": 30
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "feature_1",
+                "feature_2",
+                "feature_3",
+                "feature_4",
+                "rt_product_icon_text_xhnfFk"
+              ]
+            },
+            "variant_picker_R3rGDr": {
+              "type": "_rt-product-variant-picker",
+              "settings": {
+                "variant_style": "buttons",
+                "show_swatches": false,
+                "option_label_text_color": "",
+                "variant_style_class": "default",
+                "custom_variant_background": "{{ settings.color_palette.background }}",
+                "custom_variant_text": "{{ settings.color_palette.foreground }}",
+                "custom_variant_border": "{{ settings.color_palette.foreground }}",
+                "selected_variant_style_class": "default",
+                "custom_selected_variant_background": "{{ settings.color_palette.foreground }}",
+                "custom_selected_variant_text": "{{ settings.color_palette.background }}",
+                "custom_selected_variant_border": "{{ settings.color_palette.foreground }}",
+                "alignment": "left",
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "quantity": {
+              "type": "_rt-product-quantity",
+              "settings": {
+                "input_style": "default",
+                "input_background_color": "{{ settings.color_palette.background }}",
+                "input_text_color": "{{ settings.color_palette.foreground }}",
+                "input_border_color": "{{ settings.color_palette.foreground }}",
+                "border_width": 1,
+                "border_radius": 8
+              },
+              "blocks": {}
+            },
+            "rt_delivery": {
+              "type": "_rt-product-delivery",
+              "settings": {
+                "delivery_text": "Order today, ships in 3–7 business days"
+              },
+              "blocks": {}
+            },
+            "rt_payment": {
+              "type": "_rt-product-payment",
+              "settings": {
+                "show_payment_icons": true
+              },
+              "blocks": {}
+            },
+            "rt_services": {
+              "type": "_rt-product-services",
+              "settings": {},
+              "blocks": {
+                "returns": {
+                  "type": "_rt-product-icon-text",
+                  "settings": {
+                    "text": "30-Day Return Policy",
+                    "icon": "return",
+                    "round_icon": true,
+                    "return_days": 30
+                  },
+                  "blocks": {}
+                },
+                "members": {
+                  "type": "_rt-product-icon-text",
+                  "disabled": true,
+                  "settings": {
+                    "text": "Member’s Benefits",
+                    "icon": "gift",
+                    "round_icon": true,
+                    "return_days": 30
+                  },
+                  "blocks": {}
+                },
+                "guarantee": {
+                  "type": "_rt-product-icon-text",
+                  "settings": {
+                    "text": "Price Guarantee",
+                    "icon": "price",
+                    "round_icon": true,
+                    "return_days": 30
+                  },
+                  "blocks": {}
+                },
+                "warranty": {
+                  "type": "_rt-product-icon-text",
+                  "settings": {
+                    "text": "2-Year Warranty",
+                    "icon": "warranty",
+                    "round_icon": true,
+                    "return_days": 30
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "returns",
+                "members",
+                "guarantee",
+                "warranty"
+              ]
+            },
+            "rt_purchase": {
+              "type": "_rt-product-buy-buttons",
+              "static": true,
+              "settings": {
+                "show_accelerated_checkout": true,
+                "text_color": ""
+              },
+              "blocks": {
+                "add-to-cart": {
+                  "type": "add-to-cart",
+                  "static": true,
+                  "settings": {
+                    "style_class": "button-custom",
+                    "custom_button_background": "#ffffff",
+                    "custom_button_text": "#1f1f1f",
+                    "custom_button_border": "#d9d9d9"
+                  },
+                  "blocks": {}
+                },
+                "accelerated-checkout": {
+                  "type": "_rt-product-buy-now",
+                  "static": true,
+                  "settings": {
+                    "style_class": "button-custom",
+                    "custom_button_background": "#1f1f1f",
+                    "custom_button_text": "#ffffff",
+                    "custom_button_border": "#1f1f1f"
+                  },
+                  "blocks": {}
+                }
+              },
+              "block_order": []
+            }
+          },
+          "block_order": [
+            "rt_summary",
+            "rt_features",
+            "variant_picker_R3rGDr",
+            "quantity",
+            "rt_delivery",
+            "rt_payment",
+            "rt_services"
+          ]
+        }
+      },
+      "settings": {
+        "background_color": "#ffffff",
+        "text_color": "#1f1f1f",
+        "surface_background": "#fafafa",
+        "sale_color": "#ff1919",
+        "sale_background": "#ffebeb",
+        "padding_top_desktop": 40,
+        "padding_bottom_desktop": 40,
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0
+      }
+    },
+    "rt_nav_BjnEQH": {
+      "type": "rt-nav",
+      "blocks": {
+        "nav_block_BWDGFy": {
+          "type": "nav_block",
+          "settings": {
+            "text_color": "#000000",
+            "nav_text": "Overview",
+            "nav_id": "shopify-section-template--22366096720033__rt_grid_Uc873h"
+          }
+        },
+        "nav_block_TPwhzD": {
+          "type": "nav_block",
+          "settings": {
+            "text_color": "#000000",
+            "nav_text": "What’s in the box",
+            "nav_id": "shopify-section-template--22366096720033__rt_in_the_box"
+          }
+        },
+        "nav_block_DEEYdA": {
+          "type": "nav_block",
+          "settings": {
+            "text_color": "#000000",
+            "nav_text": "Specs",
+            "nav_id": ""
+          }
+        },
+        "nav_block_zphccF": {
+          "type": "nav_block",
+          "settings": {
+            "text_color": "#000000",
+            "nav_text": "Reviews",
+            "nav_id": ""
+          }
+        }
+      },
+      "block_order": [
+        "nav_block_BWDGFy",
+        "nav_block_TPwhzD",
+        "nav_block_DEEYdA",
+        "nav_block_zphccF"
+      ],
+      "name": "rt-nav",
+      "settings": {
+        "background_color": "#ffffff",
+        "bb_color": "#e5e5e5"
+      }
+    },
+    "rt_grid_Uc873h": {
+      "type": "rt-grid",
+      "blocks": {
+        "grid_block_kKtXnD": {
+          "type": "grid-block",
+          "settings": {
+            "image": "shopify://shop_images/image_1075.png",
+            "image_mobile": "shopify://shop_images/image_1080.png"
+          }
+        }
+      },
+      "block_order": [
+        "grid_block_kKtXnD"
+      ],
+      "disabled": true,
+      "name": "rt-grid",
+      "settings": {
+        "background_color": "#ffffff",
+        "padding_top_mobile": 32,
+        "padding_bottom_mobile": 80,
+        "padding_top_desktop": 64,
+        "padding_bottom_desktop": 120
+      }
+    },
+    "rt_icons_with_text_gjiinE": {
+      "type": "rt-icons-with-text",
+      "blocks": {
+        "title_nB64Gh": {
+          "type": "title",
+          "settings": {
+            "text_color": "#000000",
+            "text": "Sharper Details. Wider Coverage. Faster Inspections."
+          }
+        },
+        "description_6c3YEA": {
+          "type": "description",
+          "settings": {
+            "text_color": "#595959",
+            "text": "With 256×192 native resolution, NUR super-resolution up to 512×384, and a wide 56°×42° field of view, EX20 captures more detail across a larger area, helping you spot temperature anomalies faster with fewer scans."
+          }
+        },
+        "application_block_Nkgp88": {
+          "type": "application-block",
+          "settings": {
+            "icon": "shopify://shop_images/Scan_ada1c606-cd65-4d93-8312-f62e597e4a64.png",
+            "title": "256×192 Native Resolution",
+            "title_color": "#000000",
+            "text": "",
+            "text_color": "#595959"
+          }
+        },
+        "application_block_irH8rf": {
+          "type": "application-block",
+          "settings": {
+            "icon": "shopify://shop_images/UpScale.png",
+            "title": "Up to 512×384 NUR",
+            "title_color": "#000000",
+            "text": "",
+            "text_color": "#595959"
+          }
+        },
+        "application_block_6zFUQT": {
+          "type": "application-block",
+          "settings": {
+            "icon": "shopify://shop_images/Scan.png",
+            "title": "56°×42° Wide FOV",
+            "title_color": "#000000",
+            "text": "",
+            "text_color": "#595959"
+          }
+        },
+        "application_banner_block_h4tiFf": {
+          "type": "application-banner-block",
+          "settings": {
+            "banner_desktop": "shopify://shop_images/Frame_2117130538.png",
+            "banner_mobile": "shopify://shop_images/Frame_2117130450_ce804fe7-2021-4e77-9eeb-3069889b2599.png"
+          }
+        }
+      },
+      "block_order": [
+        "title_nB64Gh",
+        "description_6c3YEA",
+        "application_block_Nkgp88",
+        "application_block_irH8rf",
+        "application_block_6zFUQT",
+        "application_banner_block_h4tiFf"
+      ],
+      "name": "rt-icons-with-text",
+      "settings": {
+        "background_color": "#f5f5f9",
+        "block_background_color": "#ffffff",
+        "is_center": true,
+        "padding_top_mobile": 80,
+        "padding_bottom_mobile": 96,
+        "padding_top_desktop": 120,
+        "padding_bottom_desktop": 160
+      }
+    },
+    "rt_text_with_image_2_nQ9JHk": {
+      "type": "rt-text-with-image-2",
+      "blocks": {
+        "title_87kWYA": {
+          "type": "title",
+          "settings": {
+            "text_color": "{{ settings.color_palette.foreground }}",
+            "text": "Smarter HVAC Inspections, Made Easy."
+          }
+        },
+        "description_j3bkJd": {
+          "type": "description",
+          "settings": {
+            "text_color": "#595959",
+            "text": "AI-powered HVAC mode automatically adjusts color palettes and emissivity settings. Compare temperatures across two areas and get alerts when the difference exceeds 6°C (10.8°F), helping you spot potential issues faster."
+          }
+        },
+        "image_block_4hwtG7": {
+          "type": "image_block",
+          "settings": {
+            "image": "shopify://shop_images/HVAC_PC.png",
+            "image_mobile": "shopify://shop_images/HVAC_MO.png"
+          }
+        }
+      },
+      "block_order": [
+        "title_87kWYA",
+        "description_j3bkJd",
+        "image_block_4hwtG7"
+      ],
+      "name": "rt-text-with-image-2",
+      "settings": {
+        "background_color": "#f5f6fc",
+        "image_position": "left",
+        "text_align": "left",
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 96,
+        "padding_top_desktop": 0,
+        "padding_bottom_desktop": 160
+      }
+    },
+    "rt_text_with_image_2_BDftf4": {
+      "type": "rt-text-with-image-2",
+      "blocks": {
+        "title_jDpgzi": {
+          "type": "title",
+          "settings": {
+            "text_color": "{{ settings.color_palette.foreground }}",
+            "text": "See Heat. Spot Problems."
+          }
+        },
+        "description_tXcfKt": {
+          "type": "description",
+          "settings": {
+            "text_color": "#595959",
+            "text": "Thermal imaging reveals hidden heat patterns, helping you quickly identify potential issues in engines, brakes, and other automotive components."
+          }
+        },
+        "image_block_CJPN6V": {
+          "type": "image_block",
+          "settings": {
+            "image": "shopify://shop_images/Therma_View_PC.png",
+            "image_mobile": "shopify://shop_images/Thermal_View_MO.png"
+          }
+        }
+      },
+      "block_order": [
+        "title_jDpgzi",
+        "description_tXcfKt",
+        "image_block_CJPN6V"
+      ],
+      "name": "rt-text-with-image-2",
+      "settings": {
+        "background_color": "#f5f6fc",
+        "image_position": "right",
+        "text_align": "left",
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 96,
+        "padding_top_desktop": 0,
+        "padding_bottom_desktop": 160
+      }
+    },
+    "rt_toggle_img_xAYA7m": {
+      "type": "rt-toggle-img",
+      "blocks": {
+        "title_6YRA8f": {
+          "type": "title",
+          "settings": {
+            "text_color": "#000000",
+            "text": "Every Degree in Focus"
+          }
+        },
+        "description_9UztBn": {
+          "type": "description",
+          "settings": {
+            "text_color": "#565658",
+            "text": "Highlight critical temperature ranges, track multiple measurement points, and get instant alerts when temperatures exceed preset limits."
+          }
+        },
+        "image_block_LCwjKB": {
+          "type": "image_block",
+          "settings": {
+            "image_desktop": "shopify://shop_images/4-1-PC.png",
+            "image_mobile": "shopify://shop_images/4-1-MO.png",
+            "title": "Pinpoint Temperature Anomalies",
+            "description": "Isotherm highlights selected temperature ranges, making it easier to detect unusual heat patterns and locate potential issues."
+          }
+        },
+        "image_block_Li79fX": {
+          "type": "image_block",
+          "settings": {
+            "image_desktop": "shopify://shop_images/4-2-PC.png",
+            "image_mobile": "shopify://shop_images/4-2-MO.png",
+            "title": "Precise Temperature Tracking",
+            "description": "Automatically track hot, cold, and center spots, with up to 3 customizable measurement points for detailed temperature analysis."
+          }
+        },
+        "image_block_jgnzWx": {
+          "type": "image_block",
+          "settings": {
+            "image_desktop": "shopify://shop_images/4-3-PC.png",
+            "image_mobile": "shopify://shop_images/4-3-MO.png",
+            "title": "Automatic Alerts & Capture",
+            "description": "Set temperature thresholds to trigger instant alerts and automatically capture thermal images, making it easier to detect and document potential issues."
+          }
+        }
+      },
+      "block_order": [
+        "title_6YRA8f",
+        "description_9UztBn",
+        "image_block_LCwjKB",
+        "image_block_Li79fX",
+        "image_block_jgnzWx"
+      ],
+      "name": "rt-toggle-img",
+      "settings": {
+        "background_color": "#f5f6fc",
+        "wrapper_color": "#ffffff",
+        "block_color": "#f8f8f8",
+        "block_title_color": "#000000",
+        "block_text_color": "#565658",
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 80,
+        "padding_top_desktop": 0,
+        "padding_bottom_desktop": 160
+      }
+    },
+    "rt_banner_full_width_eYYff4": {
+      "type": "rt-banner-full-width",
+      "blocks": {
+        "title_KzQX3F": {
+          "type": "title",
+          "settings": {
+            "text_color": "#000000",
+            "text_color_mobile": "#ffffff",
+            "text": "Wireless Transfer & Software Analysis"
+          }
+        },
+        "description_9Ah783": {
+          "type": "description",
+          "settings": {
+            "text_color": "#595959",
+            "text_color_mobile": "{{ settings.color_palette.background }}",
+            "text": "Works with TI Studio PC & Mobile Software for flexible thermal analysis."
+          }
+        },
+        "image_MJVRdd": {
+          "type": "image",
+          "settings": {
+            "image_desktop": "shopify://shop_images/Frame_2117130648.png",
+            "image_mobile": "shopify://shop_images/Frame_2117130648.png",
+            "note": "*PC Software is compatible with Windows only"
+          }
+        }
+      },
+      "block_order": [
+        "title_KzQX3F",
+        "description_9Ah783",
+        "image_MJVRdd"
+      ],
+      "disabled": true,
+      "name": "rt-banner-full-width",
+      "settings": {
+        "background_color": "#ffffff",
+        "banner_desktop": "shopify://shop_images/Frame_2117130538_1.png",
+        "banner_mobile": "shopify://shop_images/Frame_2117130654.png",
+        "text_position": "left",
+        "text_align": "left",
+        "text_align_mobile": "center",
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "padding_top_desktop": 0,
+        "padding_bottom_desktop": 0
+      }
+    },
+    "rt_banner_full_width_WHMPDi": {
+      "type": "rt-banner-full-width",
+      "blocks": {
+        "title_RWYhbU": {
+          "type": "title",
+          "settings": {
+            "text_color": "#000000",
+            "text_color_mobile": "#ffffff",
+            "text": "From Inspection to Insight."
+          }
+        },
+        "description_Rp3m4a": {
+          "type": "description",
+          "settings": {
+            "text_color": "#595959",
+            "text_color_mobile": "{{ settings.color_palette.background }}",
+            "text": "Go beyond on-site inspections with TI Studio. Capture thermal images, analyze temperature data on your PC, and create professional reports—all in one seamless workflow."
+          }
+        }
+      },
+      "block_order": [
+        "title_RWYhbU",
+        "description_Rp3m4a"
+      ],
+      "name": "rt-banner-full-width",
+      "settings": {
+        "background_color": "#ffffff",
+        "banner_desktop": "shopify://shop_images/Frame_2117130538_0e182588-dd8b-4f38-81f9-11cd9cdee023.png",
+        "banner_mobile": "shopify://shop_images/Frame_2117130653.png",
+        "text_position": "left",
+        "text_align": "left",
+        "text_align_mobile": "center",
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "padding_top_desktop": 0,
+        "padding_bottom_desktop": 0
+      }
+    },
+    "rt_text_with_image_2_kYXWfV": {
+      "type": "rt-text-with-image-2",
+      "blocks": {
+        "title_efmpiy": {
+          "type": "title",
+          "settings": {
+            "text_color": "{{ settings.color_palette.foreground }}",
+            "text": "Built To Last"
+          }
+        },
+        "description_xyWhA7": {
+          "type": "description",
+          "settings": {
+            "text_color": "#595959",
+            "text": "IP54 protection, 6.6ft drop resistance,and tripod mounting for reliable field inspections."
+          }
+        },
+        "image_block_Aa9APb": {
+          "type": "image_block",
+          "settings": {
+            "image": "shopify://shop_images/Built_to_last_PC.png",
+            "image_mobile": "shopify://shop_images/Built_to_last_MO.png"
+          }
+        }
+      },
+      "block_order": [
+        "title_efmpiy",
+        "description_xyWhA7",
+        "image_block_Aa9APb"
+      ],
+      "name": "rt-text-with-image-2",
+      "settings": {
+        "background_color": "#f5f6fc",
+        "image_position": "left",
+        "text_align": "left",
+        "padding_top_mobile": 96,
+        "padding_bottom_mobile": 96,
+        "padding_top_desktop": 160,
+        "padding_bottom_desktop": 160
+      }
+    },
+    "rt_text_with_image_2_6kf7tU": {
+      "type": "rt-text-with-image-2",
+      "blocks": {
+        "title_BWXMn8": {
+          "type": "title",
+          "settings": {
+            "text_color": "{{ settings.color_palette.foreground }}",
+            "text": "Large Storage Capacity"
+          }
+        },
+        "description_CUHYwz": {
+          "type": "description",
+          "settings": {
+            "text_color": "#595959",
+            "text": "16GB built-in storage keeps thousands of thermal images and videos ready for review and analysis."
+          }
+        },
+        "image_block_i6XTMC": {
+          "type": "image_block",
+          "settings": {
+            "image": "shopify://shop_images/16_GB_Capacity.png",
+            "image_mobile": "shopify://shop_images/16_GB_Capacity_MO.png"
+          }
+        }
+      },
+      "block_order": [
+        "title_BWXMn8",
+        "description_CUHYwz",
+        "image_block_i6XTMC"
+      ],
+      "name": "rt-text-with-image-2",
+      "settings": {
+        "background_color": "#f5f6fc",
+        "image_position": "right",
+        "text_align": "left",
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 96,
+        "padding_top_desktop": 0,
+        "padding_bottom_desktop": 160
+      }
+    },
+    "rt_banner_full_width_zpVHrn": {
+      "type": "rt-banner-full-width",
+      "blocks": {
+        "title_aHXRfQ": {
+          "type": "title",
+          "settings": {
+            "text_color": "#000000",
+            "text_color_mobile": "#ffffff",
+            "text": "Built to Go the Distance"
+          }
+        },
+        "description_PXjYUR": {
+          "type": "description",
+          "settings": {
+            "text_color": "#595959",
+            "text_color_mobile": "{{ settings.color_palette.background }}",
+            "text": "Built for demanding workdays, EX20 combines lasting battery power with fast charging to keep your inspections moving."
+          }
+        },
+        "sell_points_rH3fVG": {
+          "type": "sell_points",
+          "settings": {
+            "icon_1": "shopify://shop_images/Frame_2117130628.png",
+            "title_1": "2750mAh",
+            "text_1": "Lithium Battery",
+            "icon_2": "shopify://shop_images/Frame_2117130629.png",
+            "title_2": "9 Hours",
+            "text_2": "Thermal Imaging + NUR Mode",
+            "icon_3": "shopify://shop_images/Frame_2117130630.png",
+            "title_3": "75Mins",
+            "text_3": "Charge to Over 90%"
+          }
+        }
+      },
+      "block_order": [
+        "title_aHXRfQ",
+        "description_PXjYUR",
+        "sell_points_rH3fVG"
+      ],
+      "name": "rt-banner-full-width",
+      "settings": {
+        "background_color": "#ffffff",
+        "banner_desktop": "shopify://shop_images/What_s_in_the_box.png",
+        "banner_mobile": "shopify://shop_images/Frame_2117130654_1.png",
+        "text_position": "left",
+        "text_align": "left",
+        "text_align_mobile": "left",
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "padding_top_desktop": 0,
+        "padding_bottom_desktop": 0
+      }
+    },
+    "rt_grid_p8xYMw": {
+      "type": "rt-grid",
+      "blocks": {
+        "title_yt8FiJ": {
+          "type": "title",
+          "settings": {
+            "text_color": "{{ settings.color_palette.foreground }}",
+            "text": "See Heat Your Way."
+          }
+        },
+        "description_wDprkU": {
+          "type": "description",
+          "settings": {
+            "text_color": "#595959",
+            "text": "Choose from 6 color palettes to highlight temperature differences and improve visibility across various inspection scenarios."
+          }
+        },
+        "grid_block_WywzJi": {
+          "type": "grid-block",
+          "settings": {
+            "image": "shopify://shop_images/Powered_by_TI_Studio.png",
+            "image_mobile": "shopify://shop_images/Frame_2117130478.png"
+          }
+        }
+      },
+      "block_order": [
+        "title_yt8FiJ",
+        "description_wDprkU",
+        "grid_block_WywzJi"
+      ],
+      "disabled": true,
+      "name": "rt-grid",
+      "settings": {
+        "background_color": "#f5f6fc",
+        "padding_top_mobile": 96,
+        "padding_bottom_mobile": 80,
+        "padding_top_desktop": 160,
+        "padding_bottom_desktop": 120
+      }
+    },
+    "rt_whatsinbox_DEYP9w": {
+      "type": "rt-whatsinbox",
+      "blocks": {
+        "item_qVL79G": {
+          "type": "item",
+          "disabled": true,
+          "settings": {
+            "title": "EX20*1"
+          }
+        },
+        "item_K3nrmh": {
+          "type": "item",
+          "disabled": true,
+          "settings": {
+            "title": "Packing Box*1"
+          }
+        },
+        "item_HEBVKE": {
+          "type": "item",
+          "disabled": true,
+          "settings": {
+            "title": "Product Certificate*1"
+          }
+        },
+        "item_6JLC8M": {
+          "type": "item",
+          "disabled": true,
+          "settings": {
+            "title": "Calibration Certificate*1"
+          }
+        },
+        "item_NnJ4ya": {
+          "type": "item",
+          "disabled": true,
+          "settings": {
+            "title": "Quality Certificate*1"
+          }
+        },
+        "item_mJj9hn": {
+          "type": "item",
+          "disabled": true,
+          "settings": {
+            "title": "USB-C Cable*1"
+          }
+        },
+        "item_3hQqwX": {
+          "type": "item",
+          "disabled": true,
+          "settings": {
+            "title": "Wrist Strap*1"
+          }
+        },
+        "item_dwYj6K": {
+          "type": "item",
+          "disabled": true,
+          "settings": {
+            "title": "Quick Start Guide*1"
+          }
+        }
+      },
+      "block_order": [
+        "item_qVL79G",
+        "item_K3nrmh",
+        "item_HEBVKE",
+        "item_6JLC8M",
+        "item_NnJ4ya",
+        "item_mJj9hn",
+        "item_3hQqwX",
+        "item_dwYj6K"
+      ],
+      "name": "rt-whatsin-thebox",
+      "settings": {
+        "heading": "",
+        "heading_color": "{{ settings.color_palette.background }}",
+        "item_color": "{{ settings.color_palette.background }}",
+        "background_color": "{{ settings.color_palette.background }}",
+        "image": "shopify://shop_images/EX20_PC_WIB.png",
+        "image_mobile": "shopify://shop_images/EX20_PC_WIB_MO.png",
+        "padding_top_mobile": 48,
+        "padding_bottom_mobile": 48,
+        "padding_top_desktop": 80,
+        "padding_bottom_desktop": 80
+      }
+    },
+    "rt_specification": {
+      "type": "rt-specification",
+      "blocks": {
+        "group_1": {
+          "type": "group",
+          "settings": {
+            "title": "Processing Capacity"
+          }
+        },
+        "row_1": {
+          "type": "row",
+          "settings": {
+            "label": "Operating System",
+            "value": "OxygenOS based on Android™ 15"
+          }
+        },
+        "row_2": {
+          "type": "row",
+          "settings": {
+            "label": "CPU",
+            "value": "—"
+          }
+        },
+        "row_3": {
+          "type": "row",
+          "settings": {
+            "label": "GPU",
+            "value": "—"
+          }
+        },
+        "row_4": {
+          "type": "row",
+          "settings": {
+            "label": "RAM",
+            "value": "—"
+          }
+        },
+        "row_5": {
+          "type": "row",
+          "settings": {
+            "label": "ROM",
+            "value": "—"
+          }
+        },
+        "row_6": {
+          "type": "row",
+          "settings": {
+            "label": "Storage",
+            "value": "—"
+          }
+        },
+        "row_7": {
+          "type": "row",
+          "settings": {
+            "label": "Battery",
+            "value": "4,500mAh dual-cell (2250mAh) battery, non-removable"
+          }
+        },
+        "row_8": {
+          "type": "row",
+          "settings": {
+            "label": "Weight",
+            "value": "—"
+          }
+        },
+        "group_2": {
+          "type": "group",
+          "settings": {
+            "title": "Processing Capacity"
+          }
+        },
+        "row_9": {
+          "type": "row",
+          "settings": {
+            "label": "Operating System",
+            "value": "OxygenOS based on Android™ 15"
+          }
+        },
+        "row_10": {
+          "type": "row",
+          "settings": {
+            "label": "CPU",
+            "value": "—"
+          }
+        },
+        "row_11": {
+          "type": "row",
+          "settings": {
+            "label": "GPU",
+            "value": "—"
+          }
+        },
+        "row_12": {
+          "type": "row",
+          "settings": {
+            "label": "RAM",
+            "value": "—"
+          }
+        },
+        "row_13": {
+          "type": "row",
+          "settings": {
+            "label": "ROM",
+            "value": "—"
+          }
+        },
+        "row_14": {
+          "type": "row",
+          "settings": {
+            "label": "Storage",
+            "value": "—"
+          }
+        },
+        "row_15": {
+          "type": "row",
+          "settings": {
+            "label": "Battery",
+            "value": "4,500mAh dual-cell (2250mAh) battery, non-removable"
+          }
+        },
+        "row_16": {
+          "type": "row",
+          "settings": {
+            "label": "Weight",
+            "value": "—"
+          }
+        }
+      },
+      "block_order": [
+        "group_1",
+        "row_1",
+        "row_2",
+        "row_3",
+        "row_4",
+        "row_5",
+        "row_6",
+        "row_7",
+        "row_8",
+        "group_2",
+        "row_9",
+        "row_10",
+        "row_11",
+        "row_12",
+        "row_13",
+        "row_14",
+        "row_15",
+        "row_16"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "Specification",
+        "heading_color": "#000000",
+        "background_color": "#ffffff",
+        "padding_top_mobile": 48,
+        "padding_bottom_mobile": 48,
+        "padding_top_desktop": 80,
+        "padding_bottom_desktop": 80
+      }
+    },
+    "rt_compare": {
+      "type": "rt-compare",
+      "blocks": {
+        "product_1": {
+          "type": "product",
+          "settings": {
+            "product": "ex10pro-handheld-thermal-camera",
+            "title": "CX20",
+            "price": "$389.00",
+            "viewing_label": "Currently viewing",
+            "buy_label": "",
+            "buy_url": "",
+            "learn_label": "Learn more",
+            "learn_url": "",
+            "specs": "6.70\"|2K+Fluid Display With LTPO\n120Hz|Ultra Smooth\n5G|Transformed\n8 Gen 2|Qualcomm® Snapdragon™\n50W|Wireless Charging"
+          }
+        },
+        "product_2": {
+          "type": "product",
+          "settings": {
+            "product": "ex20-handheld-thermal-camera",
+            "title": "CX20 Pro",
+            "price": "$489.00",
+            "viewing_label": "",
+            "buy_label": "Buy now",
+            "buy_url": "",
+            "learn_label": "Learn more",
+            "learn_url": "",
+            "specs": "6.70\"|2K+Fluid Display With LTPO\n120Hz|Ultra Smooth\n5G|Transformed\n8 Gen 2|Qualcomm® Snapdragon™\n50W|Wireless Charging"
+          }
+        },
+        "product_3": {
+          "type": "product",
+          "settings": {
+            "product": "ex20-pro-handheld-thermal-camera",
+            "title": "CX20 Ultra",
+            "price": "$589.00",
+            "viewing_label": "",
+            "buy_label": "Buy now",
+            "buy_url": "",
+            "learn_label": "Learn more",
+            "learn_url": "",
+            "specs": "6.70\"|2K+Fluid Display With LTPO\n120Hz|Ultra Smooth\n5G|Transformed\n8 Gen 2|--\n50W|Wireless Charging"
+          }
+        }
+      },
+      "block_order": [
+        "product_1",
+        "product_2",
+        "product_3"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "Which is the Best for You?",
+        "heading_color": "#000000",
+        "link_text": "View All Comparisons",
+        "link_url": "",
+        "background_color": "#ffffff",
+        "padding_top_mobile": 48,
+        "padding_bottom_mobile": 48,
+        "padding_top_desktop": 80,
+        "padding_bottom_desktop": 80
+      }
+    },
+    "rt_faq": {
+      "type": "rt-faq",
+      "blocks": {
+        "item_1": {
+          "type": "item",
+          "settings": {
+            "question": "Item",
+            "answer": "<p>This thermal camera is designed for everyday inspection. Connect it to the Raythink app to transfer images and review temperature data.</p>"
+          }
+        },
+        "item_2": {
+          "type": "item",
+          "settings": {
+            "question": "Item",
+            "answer": "<p>This thermal camera is designed for everyday inspection. Connect it to the Raythink app to transfer images and review temperature data.</p>"
+          }
+        },
+        "item_3": {
+          "type": "item",
+          "settings": {
+            "question": "Item",
+            "answer": "<p>This thermal camera is designed for everyday inspection. Connect it to the Raythink app to transfer images and review temperature data.</p>"
+          }
+        },
+        "item_4": {
+          "type": "item",
+          "settings": {
+            "question": "Item",
+            "answer": "<p>This thermal camera is designed for everyday inspection. Connect it to the Raythink app to transfer images and review temperature data.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4"
+      ],
+      "disabled": true,
+      "settings": {
+        "heading": "FAQ",
+        "heading_color": "#000000",
+        "background_color": "#ffffff",
+        "padding_top_mobile": 48,
+        "padding_bottom_mobile": 48,
+        "padding_top_desktop": 80,
+        "padding_bottom_desktop": 80
+      }
+    }
+  },
+  "order": [
+    "main",
+    "rt_nav_BjnEQH",
+    "rt_grid_Uc873h",
+    "rt_icons_with_text_gjiinE",
+    "rt_text_with_image_2_nQ9JHk",
+    "rt_text_with_image_2_BDftf4",
+    "rt_toggle_img_xAYA7m",
+    "rt_banner_full_width_eYYff4",
+    "rt_banner_full_width_WHMPDi",
+    "rt_text_with_image_2_kYXWfV",
+    "rt_text_with_image_2_6kf7tU",
+    "rt_banner_full_width_zpVHrn",
+    "rt_grid_p8xYMw",
+    "rt_whatsinbox_DEYP9w",
+    "rt_specification",
+    "rt_compare",
+    "rt_faq"
+  ]
+}
