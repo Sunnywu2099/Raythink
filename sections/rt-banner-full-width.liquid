@@ -77,14 +77,12 @@
   }
   #shopify-section-{{ section.id }} .rt-banner-sell-point__title{
     margin: 0;
-    color: #ffffff;
     font-size: 28px;
     line-height: 32px;
     font-weight: 700;
   }
   #shopify-section-{{ section.id }} .rt-banner-sell-point__text{
     margin: 0;
-    color: #C3C9D1;
     font-size: 14px;
     line-height: 18px;
   }
@@ -130,11 +128,9 @@
     #shopify-section-{{ section.id }} .rt-banner-sell-point__title{
       font-size: 32px;
       line-height: 36px;
-      color: #2458a7;
     }
     #shopify-section-{{ section.id }} .rt-banner-sell-point__text{
       margin: 2px 0 0;
-      color: #595959;
     }
   }
 {% endstyle %}
@@ -187,6 +183,12 @@
               endif
             %}
             {% if has_sell_point %}
+              {% liquid
+                assign title_color = block.settings.title_color | default: '#2458a7'
+                assign title_color_mobile = block.settings.title_color_mobile | default: '#ffffff'
+                assign text_color = block.settings.text_color | default: '#595959'
+                assign text_color_mobile = block.settings.text_color_mobile | default: '#C3C9D1'
+              %}
               <ul class="rt-banner-sell-points" {{ block.shopify_attributes }}>
                 {% for index in (1..3) %}
                   {% liquid
@@ -208,10 +210,20 @@
                       </span>
                       <div class="rt-banner-sell-point__body">
                         {% if point_title != blank %}
-                          <p class="rt-banner-sell-point__title">{{ point_title | escape }}</p>
+                          <p
+                            class="rt-banner-sell-point__title rt-color-mobile"
+                            style="--color-text: {{ title_color }}; --color-text-mobile: {{ title_color_mobile }};"
+                          >
+                            {{ point_title | escape }}
+                          </p>
                         {% endif %}
                         {% if point_text != blank %}
-                          <p class="rt-banner-sell-point__text">{{ point_text | escape }}</p>
+                          <p
+                            class="rt-banner-sell-point__text rt-color-mobile"
+                            style="--color-text: {{ text_color }}; --color-text-mobile: {{ text_color_mobile }};"
+                          >
+                            {{ point_text | escape }}
+                          </p>
                         {% endif %}
                       </div>
                     </li>
@@ -422,6 +434,34 @@
       "name": "卖点",
       "limit": 1,
       "settings": [
+        {
+          "type": "header",
+          "content": "字体颜色"
+        },
+        {
+          "type": "color",
+          "id": "title_color",
+          "label": "标题颜色",
+          "default": "#2458a7"
+        },
+        {
+          "type": "color",
+          "id": "title_color_mobile",
+          "label": "标题颜色（移动端）",
+          "default": "#ffffff"
+        },
+        {
+          "type": "color",
+          "id": "text_color",
+          "label": "内容颜色",
+          "default": "#595959"
+        },
+        {
+          "type": "color",
+          "id": "text_color_mobile",
+          "label": "内容颜色（移动端）",
+          "default": "#C3C9D1"
+        },
         {
           "type": "image_picker",
           "id": "icon_1",
