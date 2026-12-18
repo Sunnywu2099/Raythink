@@ -455,7 +455,7 @@
           "settings": {
             "icon": "shopify://shop_images/Scan_ada1c606-cd65-4d93-8312-f62e597e4a64.png",
             "title": "256×192 Native Resolution",
-            "title_color": "#000000",
+            "title_color": "{{ settings.color_palette.background }}",
             "text": "",
             "text_color": "#595959"
           }
@@ -465,7 +465,7 @@
           "settings": {
             "icon": "shopify://shop_images/UpScale.png",
             "title": "Up to 512×384 NUR",
-            "title_color": "#000000",
+            "title_color": "{{ settings.color_palette.background }}",
             "text": "",
             "text_color": "#595959"
           }
@@ -475,7 +475,7 @@
           "settings": {
             "icon": "shopify://shop_images/Scan.png",
             "title": "56°×42° Wide FOV",
-            "title_color": "#000000",
+            "title_color": "{{ settings.color_palette.background }}",
             "text": "",
             "text_color": "#595959"
           }
@@ -498,8 +498,8 @@
       ],
       "name": "rt-icons-with-text",
       "settings": {
-        "background_color": "#f5f5f9",
-        "block_background_color": "#ffffff",
+        "background_color": "{{ settings.color_palette.foreground }}",
+        "block_background_color": "#1A1A1A",
         "is_center": true,
         "padding_top_mobile": 80,
         "padding_bottom_mobile": 96,
