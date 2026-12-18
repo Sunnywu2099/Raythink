@@ -531,8 +531,10 @@
           "settings": {
             "title_color": "{{ settings.color_palette.background }}",
             "title_color_mobile": "{{ settings.color_palette.background }}",
-            "text_color": "#A9A9A9",
-            "text_color_mobile": "#A9A9A9",
+            "text_color": "#a9a9a9",
+            "text_color_mobile": "#a9a9a9",
+            "icon_background": false,
+            "icon_background_color": "#ffffff",
             "icon_1": "shopify://shop_images/Frame_2117130628_4e749841-a62f-4887-91d3-eb3e49c1ed76.png",
             "title_1": "8 GB",
             "text_1": "Built-In Storage",
