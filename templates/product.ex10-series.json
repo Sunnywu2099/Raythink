@@ -351,6 +351,45 @@
         "padding_bottom_desktop": 120
       }
     },
+    "rt_full_banner_KLtBJK": {
+      "type": "rt-full-banner",
+      "blocks": {
+        "title_TeMCRf": {
+          "type": "title",
+          "settings": {
+            "text_color": "{{ settings.color_palette.background }}",
+            "text": "See Where Temperatures Change"
+          }
+        },
+        "description_iyCgKQ": {
+          "type": "description",
+          "settings": {
+            "text_color": "#A6A6A6",
+            "text": "Handheld Thermal Imaging for Everyday Inspections"
+          }
+        },
+        "full_banner_block_YPhzgP": {
+          "type": "full-banner-block",
+          "settings": {
+            "image": "shopify://shop_images/6-PC.png",
+            "image_mobile": "shopify://shop_images/EX10__IP54_2m.png"
+          }
+        }
+      },
+      "block_order": [
+        "title_TeMCRf",
+        "description_iyCgKQ",
+        "full_banner_block_YPhzgP"
+      ],
+      "name": "rt-full-banner",
+      "settings": {
+        "background_color": "{{ settings.color_palette.foreground }}",
+        "padding_top_mobile": 32,
+        "padding_bottom_mobile": 80,
+        "padding_top_desktop": 64,
+        "padding_bottom_desktop": 120
+      }
+    },
     "rt_text_with_image_2_nQ9JHk": {
       "type": "rt-text-with-image-2",
       "blocks": {
@@ -529,6 +568,12 @@
         "sell_points_rH3fVG": {
           "type": "sell_points",
           "settings": {
+            "title_color": "{{ settings.color_palette.background }}",
+            "title_color_mobile": "{{ settings.color_palette.background }}",
+            "text_color": "#a9a9a9",
+            "text_color_mobile": "#a9a9a9",
+            "icon_background": false,
+            "icon_background_color": "#ffffff",
             "icon_1": "shopify://shop_images/Frame_2117130628_4e749841-a62f-4887-91d3-eb3e49c1ed76.png",
             "title_1": "8 GB",
             "text_1": "Built-In Storage",
@@ -547,16 +592,16 @@
       ],
       "name": "rt-banner-full-width",
       "settings": {
-        "background_color": "#ffffff",
+        "background_color": "{{ settings.color_palette.foreground }}",
         "banner_desktop": "shopify://shop_images/Frame_2117130540_1.png",
         "banner_mobile": "shopify://shop_images/Frame_2117130591_04830fd2-f5bc-4a75-bc7f-0014cedd3324.png",
         "text_position": "left",
         "text_align": "left",
         "text_align_mobile": "left",
         "padding_top_mobile": 0,
-        "padding_bottom_mobile": 0,
+        "padding_bottom_mobile": 80,
         "padding_top_desktop": 0,
-        "padding_bottom_desktop": 0
+        "padding_bottom_desktop": 160
       }
     },
     "rt_banner_full_width_WHMPDi": {
@@ -573,8 +618,8 @@
         "description_Rp3m4a": {
           "type": "description",
           "settings": {
-            "text_color": "#C9CFD9",
-            "text_color_mobile": "#C9CFD9",
+            "text_color": "#c9cfd9",
+            "text_color_mobile": "#c9cfd9",
             "text": "Works with TI Studio PC Software in-depth thermal analysis."
           }
         },
@@ -583,7 +628,8 @@
           "settings": {
             "image_desktop": "shopify://shop_images/Frame_2117130442.png",
             "image_mobile": "shopify://shop_images/Group_2085661237.png",
-            "note": "*Note: Windows Compatible Only"
+            "note": "*Note: Windows Compatible Only",
+            "note_color": "#9da6b3"
           }
         }
       },
@@ -604,6 +650,45 @@
         "padding_bottom_mobile": 0,
         "padding_top_desktop": 0,
         "padding_bottom_desktop": 0
+      }
+    },
+    "rt_full_banner_wbHQjV": {
+      "type": "rt-full-banner",
+      "blocks": {
+        "title_wkmE3P": {
+          "type": "title",
+          "settings": {
+            "text_color": "{{ settings.color_palette.background }}",
+            "text": "Built for Everyday Fieldwork"
+          }
+        },
+        "description_CwbWLe": {
+          "type": "description",
+          "settings": {
+            "text_color": "#A6A6A6",
+            "text": "IP54-rated protection helps guard against dust and splashes, while 6.6 ft (2 m) drop protection adds durability for field use."
+          }
+        },
+        "full_banner_block_BMkM6E": {
+          "type": "full-banner-block",
+          "settings": {
+            "image": "shopify://shop_images/6-PC.png",
+            "image_mobile": "shopify://shop_images/EX10__IP54_2m.png"
+          }
+        }
+      },
+      "block_order": [
+        "title_wkmE3P",
+        "description_CwbWLe",
+        "full_banner_block_BMkM6E"
+      ],
+      "name": "rt-full-banner",
+      "settings": {
+        "background_color": "{{ settings.color_palette.foreground }}",
+        "padding_top_mobile": 80,
+        "padding_bottom_mobile": 80,
+        "padding_top_desktop": 120,
+        "padding_bottom_desktop": 120
       }
     },
     "rt_grid_p8xYMw": {
@@ -1007,11 +1092,13 @@
     "main",
     "rt_nav_BjnEQH",
     "rt_grid_Uc873h",
+    "rt_full_banner_KLtBJK",
     "rt_text_with_image_2_nQ9JHk",
     "rt_text_with_image_2_BDftf4",
     "rt_icons_with_text_gjiinE",
     "rt_banner_full_width_zpVHrn",
     "rt_banner_full_width_WHMPDi",
+    "rt_full_banner_wbHQjV",
     "rt_grid_p8xYMw",
     "rt_whatsinbox_DEYP9w",
     "rt_specification",
