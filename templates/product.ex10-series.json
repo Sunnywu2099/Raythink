@@ -445,8 +445,8 @@
         "image_block_4hwtG7": {
           "type": "image_block",
           "settings": {
-            "image": "shopify://shop_images/HVAC_PC.png",
-            "image_mobile": "shopify://shop_images/HVAC_MO.png"
+            "image": "shopify://shop_images/1-PC.png",
+            "image_mobile": "shopify://shop_images/1-MO.png"
           }
         }
       },
