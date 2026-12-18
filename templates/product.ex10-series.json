@@ -458,7 +458,7 @@
       "name": "rt-text-with-image-2",
       "settings": {
         "background_color": "{{ settings.color_palette.foreground }}",
-        "image_position": "left",
+        "image_position": "right",
         "text_align": "left",
         "padding_top_mobile": 0,
         "padding_bottom_mobile": 96,
@@ -499,7 +499,7 @@
       "name": "rt-text-with-image-2",
       "settings": {
         "background_color": "{{ settings.color_palette.foreground }}",
-        "image_position": "right",
+        "image_position": "left",
         "text_align": "left",
         "padding_top_mobile": 0,
         "padding_bottom_mobile": 96,
