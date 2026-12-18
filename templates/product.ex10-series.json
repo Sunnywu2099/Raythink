@@ -464,7 +464,7 @@
           "type": "application-block",
           "settings": {
             "icon": "shopify://shop_images/UpScale_4807caed-dfd3-4dd6-89dd-f65114351d2c.png",
-            "title": "Up to 512×384 NUR",
+            "title": "2.8″ Screen",
             "title_color": "{{ settings.color_palette.background }}",
             "text": "",
             "text_color": "#595959"
@@ -474,7 +474,7 @@
           "type": "application-block",
           "settings": {
             "icon": "shopify://shop_images/Frame_2117130684.png",
-            "title": "56°×42° Wide FOV",
+            "title": "Wide Temperature Range",
             "title_color": "{{ settings.color_palette.background }}",
             "text": "",
             "text_color": "#595959"
