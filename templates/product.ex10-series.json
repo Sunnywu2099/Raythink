@@ -529,6 +529,10 @@
         "sell_points_rH3fVG": {
           "type": "sell_points",
           "settings": {
+            "title_color": "{{ settings.color_palette.background }}",
+            "title_color_mobile": "{{ settings.color_palette.background }}",
+            "text_color": "#A9A9A9",
+            "text_color_mobile": "#A9A9A9",
             "icon_1": "shopify://shop_images/Frame_2117130628_4e749841-a62f-4887-91d3-eb3e49c1ed76.png",
             "title_1": "8 GB",
             "text_1": "Built-In Storage",
@@ -573,8 +577,8 @@
         "description_Rp3m4a": {
           "type": "description",
           "settings": {
-            "text_color": "#C9CFD9",
-            "text_color_mobile": "#C9CFD9",
+            "text_color": "#c9cfd9",
+            "text_color_mobile": "#c9cfd9",
             "text": "Works with TI Studio PC Software in-depth thermal analysis."
           }
         },
