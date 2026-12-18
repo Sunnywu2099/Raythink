@@ -565,16 +565,16 @@
         "title_RWYhbU": {
           "type": "title",
           "settings": {
-            "text_color": "#000000",
-            "text_color_mobile": "#ffffff",
+            "text_color": "{{ settings.color_palette.background }}",
+            "text_color_mobile": "{{ settings.color_palette.background }}",
             "text": "PC SOFTWARE ANALYSIS"
           }
         },
         "description_Rp3m4a": {
           "type": "description",
           "settings": {
-            "text_color": "#595959",
-            "text_color_mobile": "{{ settings.color_palette.background }}",
+            "text_color": "#C9CFD9",
+            "text_color_mobile": "#C9CFD9",
             "text": "Works with TI Studio PC Software in-depth thermal analysis."
           }
         },
