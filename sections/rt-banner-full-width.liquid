@@ -44,7 +44,6 @@
       text-align: left;
       font-size: 12px;
       margin-top: 8px;
-      color: #ffffff;
   }
   #shopify-section-{{ section.id }} .rt-banner-sell-points{
     list-style: none;
@@ -117,9 +116,6 @@
       max-width: 572px;
       margin: 28px 0 0px;
     }
-    #shopify-section-{{ section.id }} .rt-banner-full-width-image-note{
-      color: rgba(0, 0, 0, .65);
-    }
     #shopify-section-{{ section.id }} .rt-banner-sell-points{
       margin-top: 40px;
       gap: 28px;
@@ -182,7 +178,10 @@
                   loading: 'lazy'
                 %}
               </div>
-              <div class="rt-banner-full-width-image-note">
+              <div
+                class="rt-banner-full-width-image-note"
+                style="color: {{ block.settings.note_color | default: '#595959' }};"
+              >
                 {{ block.settings.note }}
               </div>
             </div>
@@ -446,6 +445,12 @@
           "id": "note",
           "label": "备注",
           "default": "*PC Software is compatible with Windows only"
+        },
+        {
+          "type": "color",
+          "id": "note_color",
+          "label": "备注颜色",
+          "default": "#595959"
         }
       ]
     },
