@@ -439,15 +439,15 @@
         "title_nB64Gh": {
           "type": "title",
           "settings": {
-            "text_color": "#000000",
-            "text": "Sharper Details. Wider Coverage. Faster Inspections."
+            "text_color": "{{ settings.color_palette.background }}",
+            "text": "Compare Temperatures at 3 Custom Spots"
           }
         },
         "description_6c3YEA": {
           "type": "description",
           "settings": {
-            "text_color": "#595959",
-            "text": "With 256×192 native resolution, NUR super-resolution up to 512×384, and a wide 56°×42° field of view, EX20 captures more detail across a larger area, helping you spot temperature anomalies faster with fewer scans."
+            "text_color": "#A6A6A6",
+            "text": "Review all three readings on the 2.8-inch display."
           }
         },
         "application_block_Nkgp88": {
