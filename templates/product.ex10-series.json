@@ -431,15 +431,15 @@
         "title_87kWYA": {
           "type": "title",
           "settings": {
-            "text_color": "{{ settings.color_palette.foreground }}",
-            "text": "Smarter HVAC Inspections, Made Easy."
+            "text_color": "{{ settings.color_palette.background }}",
+            "text": "See More Detail with Real-Time NUR-Resolution"
           }
         },
         "description_j3bkJd": {
           "type": "description",
           "settings": {
-            "text_color": "#595959",
-            "text": "AI-powered HVAC mode automatically adjusts color palettes and emissivity settings. Compare temperatures across two areas and get alerts when the difference exceeds 6°C (10.8°F), helping you spot potential issues faster."
+            "text_color": "{{ settings.color_palette.background }}",
+            "text": "Take a closer look at temperature patterns along window frames, edges, and joints."
           }
         },
         "image_block_4hwtG7": {
@@ -457,7 +457,7 @@
       ],
       "name": "rt-text-with-image-2",
       "settings": {
-        "background_color": "#f5f6fc",
+        "background_color": "{{ settings.color_palette.foreground }}",
         "image_position": "left",
         "text_align": "left",
         "padding_top_mobile": 0,
