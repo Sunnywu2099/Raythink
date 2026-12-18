@@ -486,8 +486,8 @@
         "image_block_CJPN6V": {
           "type": "image_block",
           "settings": {
-            "image": "shopify://shop_images/Therma_View_PC.png",
-            "image_mobile": "shopify://shop_images/Thermal_View_MO.png"
+            "image": "shopify://shop_images/2-PC.png",
+            "image_mobile": "shopify://shop_images/2-MO.png"
           }
         }
       },
