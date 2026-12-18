@@ -10,6 +10,10 @@
 
   assign text_align = ss.text_align | default: 'left'
   assign text_align_mobile = ss.text_align_mobile | default: 'left'
+  assign pt_mobile = ss.padding_top_mobile | default: 0
+  assign pb_mobile = ss.padding_bottom_mobile | default: 0
+  assign pt_desktop = ss.padding_top_desktop | default: 0
+  assign pb_desktop = ss.padding_bottom_desktop | default: 0
 -%}
 
 {%- capture container_padding -%}
