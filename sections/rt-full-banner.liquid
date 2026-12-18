@@ -57,18 +57,17 @@
           {%- endfor -%}
         </div>
       {%- endif -%}
-
-      <div class="rt-full-banner-box">
-        {%- for block in section.blocks -%}
-          {%- case block.type -%}
-            {%- when 'full-banner-block' -%}
-              {% render 'rt-image2picture',
-                image_mobile: block.settings.image_mobile,
-                image_desktop: block.settings.image
-              %}
-          {%- endcase -%}
-        {%- endfor -%}
-      </div>
+    </div>
+    <div class="rt-full-banner-box">
+      {%- for block in section.blocks -%}
+        {%- case block.type -%}
+          {%- when 'full-banner-block' -%}
+            {% render 'rt-image2picture',
+              image_mobile: block.settings.image_mobile,
+              image_desktop: block.settings.image
+            %}
+        {%- endcase -%}
+      {%- endfor -%}
     </div>
   </div>
 </div>
