@@ -472,15 +472,15 @@
         "title_jDpgzi": {
           "type": "title",
           "settings": {
-            "text_color": "{{ settings.color_palette.foreground }}",
-            "text": "See Heat. Spot Problems."
+            "text_color": "{{ settings.color_palette.background }}",
+            "text": "Get an Alert. Save the Thermal Image."
           }
         },
         "description_tXcfKt": {
           "type": "description",
           "settings": {
-            "text_color": "#595959",
-            "text": "Thermal imaging reveals hidden heat patterns, helping you quickly identify potential issues in engines, brakes, and other automotive components."
+            "text_color": "#A6A6A6",
+            "text": "Set high and low temperature limits. When an alert is triggered, EX10 automatically captures a thermal image for review."
           }
         },
         "image_block_CJPN6V": {
@@ -498,7 +498,7 @@
       ],
       "name": "rt-text-with-image-2",
       "settings": {
-        "background_color": "#f5f6fc",
+        "background_color": "{{ settings.color_palette.foreground }}",
         "image_position": "right",
         "text_align": "left",
         "padding_top_mobile": 0,
