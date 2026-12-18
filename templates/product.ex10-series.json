@@ -581,6 +581,8 @@
         "image_nYMA7U": {
           "type": "image",
           "settings": {
+            "image_desktop": "shopify://shop_images/Frame_2117130442.png",
+            "image_mobile": "shopify://shop_images/Group_2085661237.png",
             "note": "*Note: Windows Compatible Only"
           }
         }
@@ -593,8 +595,8 @@
       "name": "rt-banner-full-width",
       "settings": {
         "background_color": "#ffffff",
-        "banner_desktop": "shopify://shop_images/Frame_2117130538_0e182588-dd8b-4f38-81f9-11cd9cdee023.png",
-        "banner_mobile": "shopify://shop_images/Frame_2117130653.png",
+        "banner_desktop": "shopify://shop_images/5-PC.png",
+        "banner_mobile": "shopify://shop_images/5-MO.png",
         "text_position": "left",
         "text_align": "left",
         "text_align_mobile": "center",
