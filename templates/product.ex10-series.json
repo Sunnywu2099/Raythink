@@ -559,120 +559,6 @@
         "padding_bottom_desktop": 0
       }
     },
-    "rt_toggle_img_xAYA7m": {
-      "type": "rt-toggle-img",
-      "blocks": {
-        "title_6YRA8f": {
-          "type": "title",
-          "settings": {
-            "text_color": "#000000",
-            "text": "Every Degree in Focus"
-          }
-        },
-        "description_9UztBn": {
-          "type": "description",
-          "settings": {
-            "text_color": "#565658",
-            "text": "Highlight critical temperature ranges, track multiple measurement points, and get instant alerts when temperatures exceed preset limits."
-          }
-        },
-        "image_block_LCwjKB": {
-          "type": "image_block",
-          "settings": {
-            "image_desktop": "shopify://shop_images/4-1-PC.png",
-            "image_mobile": "shopify://shop_images/4-1-MO.png",
-            "title": "Pinpoint Temperature Anomalies",
-            "description": "Isotherm highlights selected temperature ranges, making it easier to detect unusual heat patterns and locate potential issues."
-          }
-        },
-        "image_block_Li79fX": {
-          "type": "image_block",
-          "settings": {
-            "image_desktop": "shopify://shop_images/4-2-PC.png",
-            "image_mobile": "shopify://shop_images/4-2-MO.png",
-            "title": "Precise Temperature Tracking",
-            "description": "Automatically track hot, cold, and center spots, with up to 3 customizable measurement points for detailed temperature analysis."
-          }
-        },
-        "image_block_jgnzWx": {
-          "type": "image_block",
-          "settings": {
-            "image_desktop": "shopify://shop_images/4-3-PC.png",
-            "image_mobile": "shopify://shop_images/4-3-MO.png",
-            "title": "Automatic Alerts & Capture",
-            "description": "Set temperature thresholds to trigger instant alerts and automatically capture thermal images, making it easier to detect and document potential issues."
-          }
-        }
-      },
-      "block_order": [
-        "title_6YRA8f",
-        "description_9UztBn",
-        "image_block_LCwjKB",
-        "image_block_Li79fX",
-        "image_block_jgnzWx"
-      ],
-      "disabled": true,
-      "name": "rt-toggle-img",
-      "settings": {
-        "background_color": "#f5f6fc",
-        "wrapper_color": "#ffffff",
-        "block_color": "#f8f8f8",
-        "block_title_color": "#000000",
-        "block_text_color": "#565658",
-        "padding_top_mobile": 0,
-        "padding_bottom_mobile": 80,
-        "padding_top_desktop": 0,
-        "padding_bottom_desktop": 160
-      }
-    },
-    "rt_banner_full_width_eYYff4": {
-      "type": "rt-banner-full-width",
-      "blocks": {
-        "title_KzQX3F": {
-          "type": "title",
-          "settings": {
-            "text_color": "#000000",
-            "text_color_mobile": "#ffffff",
-            "text": "Wireless Transfer & Software Analysis"
-          }
-        },
-        "description_9Ah783": {
-          "type": "description",
-          "settings": {
-            "text_color": "#595959",
-            "text_color_mobile": "{{ settings.color_palette.background }}",
-            "text": "Works with TI Studio PC & Mobile Software for flexible thermal analysis."
-          }
-        },
-        "image_MJVRdd": {
-          "type": "image",
-          "settings": {
-            "image_desktop": "shopify://shop_images/Frame_2117130648.png",
-            "image_mobile": "shopify://shop_images/Frame_2117130648.png",
-            "note": "*PC Software is compatible with Windows only"
-          }
-        }
-      },
-      "block_order": [
-        "title_KzQX3F",
-        "description_9Ah783",
-        "image_MJVRdd"
-      ],
-      "disabled": true,
-      "name": "rt-banner-full-width",
-      "settings": {
-        "background_color": "#ffffff",
-        "banner_desktop": "shopify://shop_images/Frame_2117130538_1.png",
-        "banner_mobile": "shopify://shop_images/Frame_2117130654.png",
-        "text_position": "left",
-        "text_align": "left",
-        "text_align_mobile": "center",
-        "padding_top_mobile": 0,
-        "padding_bottom_mobile": 0,
-        "padding_top_desktop": 0,
-        "padding_bottom_desktop": 0
-      }
-    },
     "rt_banner_full_width_WHMPDi": {
       "type": "rt-banner-full-width",
       "blocks": {
@@ -1123,8 +1009,6 @@
     "rt_text_with_image_2_BDftf4",
     "rt_icons_with_text_gjiinE",
     "rt_banner_full_width_zpVHrn",
-    "rt_toggle_img_xAYA7m",
-    "rt_banner_full_width_eYYff4",
     "rt_banner_full_width_WHMPDi",
     "rt_grid_p8xYMw",
     "rt_whatsinbox_DEYP9w",
