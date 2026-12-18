@@ -351,80 +351,6 @@
         "padding_bottom_desktop": 120
       }
     },
-    "rt_icons_with_text_gjiinE": {
-      "type": "rt-icons-with-text",
-      "blocks": {
-        "title_nB64Gh": {
-          "type": "title",
-          "settings": {
-            "text_color": "#000000",
-            "text": "Sharper Details. Wider Coverage. Faster Inspections."
-          }
-        },
-        "description_6c3YEA": {
-          "type": "description",
-          "settings": {
-            "text_color": "#595959",
-            "text": "With 256×192 native resolution, NUR super-resolution up to 512×384, and a wide 56°×42° field of view, EX20 captures more detail across a larger area, helping you spot temperature anomalies faster with fewer scans."
-          }
-        },
-        "application_block_Nkgp88": {
-          "type": "application-block",
-          "settings": {
-            "icon": "shopify://shop_images/Scan_ada1c606-cd65-4d93-8312-f62e597e4a64.png",
-            "title": "256×192 Native Resolution",
-            "title_color": "#000000",
-            "text": "",
-            "text_color": "#595959"
-          }
-        },
-        "application_block_irH8rf": {
-          "type": "application-block",
-          "settings": {
-            "icon": "shopify://shop_images/UpScale.png",
-            "title": "Up to 512×384 NUR",
-            "title_color": "#000000",
-            "text": "",
-            "text_color": "#595959"
-          }
-        },
-        "application_block_6zFUQT": {
-          "type": "application-block",
-          "settings": {
-            "icon": "shopify://shop_images/Scan.png",
-            "title": "56°×42° Wide FOV",
-            "title_color": "#000000",
-            "text": "",
-            "text_color": "#595959"
-          }
-        },
-        "application_banner_block_h4tiFf": {
-          "type": "application-banner-block",
-          "settings": {
-            "banner_desktop": "shopify://shop_images/Frame_2117130538.png",
-            "banner_mobile": "shopify://shop_images/Frame_2117130450_ce804fe7-2021-4e77-9eeb-3069889b2599.png"
-          }
-        }
-      },
-      "block_order": [
-        "title_nB64Gh",
-        "description_6c3YEA",
-        "application_block_Nkgp88",
-        "application_block_irH8rf",
-        "application_block_6zFUQT",
-        "application_banner_block_h4tiFf"
-      ],
-      "name": "rt-icons-with-text",
-      "settings": {
-        "background_color": "#f5f5f9",
-        "block_background_color": "#ffffff",
-        "is_center": true,
-        "padding_top_mobile": 80,
-        "padding_bottom_mobile": 96,
-        "padding_top_desktop": 120,
-        "padding_bottom_desktop": 160
-      }
-    },
     "rt_text_with_image_2_nQ9JHk": {
       "type": "rt-text-with-image-2",
       "blocks": {
@@ -504,6 +430,80 @@
         "padding_top_mobile": 0,
         "padding_bottom_mobile": 96,
         "padding_top_desktop": 0,
+        "padding_bottom_desktop": 160
+      }
+    },
+    "rt_icons_with_text_gjiinE": {
+      "type": "rt-icons-with-text",
+      "blocks": {
+        "title_nB64Gh": {
+          "type": "title",
+          "settings": {
+            "text_color": "#000000",
+            "text": "Sharper Details. Wider Coverage. Faster Inspections."
+          }
+        },
+        "description_6c3YEA": {
+          "type": "description",
+          "settings": {
+            "text_color": "#595959",
+            "text": "With 256×192 native resolution, NUR super-resolution up to 512×384, and a wide 56°×42° field of view, EX20 captures more detail across a larger area, helping you spot temperature anomalies faster with fewer scans."
+          }
+        },
+        "application_block_Nkgp88": {
+          "type": "application-block",
+          "settings": {
+            "icon": "shopify://shop_images/Scan_ada1c606-cd65-4d93-8312-f62e597e4a64.png",
+            "title": "256×192 Native Resolution",
+            "title_color": "#000000",
+            "text": "",
+            "text_color": "#595959"
+          }
+        },
+        "application_block_irH8rf": {
+          "type": "application-block",
+          "settings": {
+            "icon": "shopify://shop_images/UpScale.png",
+            "title": "Up to 512×384 NUR",
+            "title_color": "#000000",
+            "text": "",
+            "text_color": "#595959"
+          }
+        },
+        "application_block_6zFUQT": {
+          "type": "application-block",
+          "settings": {
+            "icon": "shopify://shop_images/Scan.png",
+            "title": "56°×42° Wide FOV",
+            "title_color": "#000000",
+            "text": "",
+            "text_color": "#595959"
+          }
+        },
+        "application_banner_block_h4tiFf": {
+          "type": "application-banner-block",
+          "settings": {
+            "banner_desktop": "shopify://shop_images/Frame_2117130538.png",
+            "banner_mobile": "shopify://shop_images/Frame_2117130450_ce804fe7-2021-4e77-9eeb-3069889b2599.png"
+          }
+        }
+      },
+      "block_order": [
+        "title_nB64Gh",
+        "description_6c3YEA",
+        "application_block_Nkgp88",
+        "application_block_irH8rf",
+        "application_block_6zFUQT",
+        "application_banner_block_h4tiFf"
+      ],
+      "name": "rt-icons-with-text",
+      "settings": {
+        "background_color": "#f5f5f9",
+        "block_background_color": "#ffffff",
+        "is_center": true,
+        "padding_top_mobile": 80,
+        "padding_bottom_mobile": 96,
+        "padding_top_desktop": 120,
         "padding_bottom_desktop": 160
       }
     },
@@ -1112,9 +1112,9 @@
     "main",
     "rt_nav_BjnEQH",
     "rt_grid_Uc873h",
-    "rt_icons_with_text_gjiinE",
     "rt_text_with_image_2_nQ9JHk",
     "rt_text_with_image_2_BDftf4",
+    "rt_icons_with_text_gjiinE",
     "rt_toggle_img_xAYA7m",
     "rt_banner_full_width_eYYff4",
     "rt_banner_full_width_WHMPDi",
