@@ -370,7 +370,10 @@
         },
         "full_banner_block_YPhzgP": {
           "type": "full-banner-block",
-          "settings": {}
+          "settings": {
+            "image": "shopify://shop_images/6-PC.png",
+            "image_mobile": "shopify://shop_images/EX10__IP54_2m.png"
+          }
         }
       },
       "block_order": [
