@@ -748,7 +748,7 @@
           "settings": {
             "text_color": "#000000",
             "text_color_mobile": "#ffffff",
-            "text": "Built to Go the Distance"
+            "text": "Save Your Findings as You Go"
           }
         },
         "description_PXjYUR": {
@@ -756,7 +756,7 @@
           "settings": {
             "text_color": "#595959",
             "text_color_mobile": "{{ settings.color_palette.background }}",
-            "text": "Built for demanding workdays, EX20 combines lasting battery power with fast charging to keep your inspections moving."
+            "text": "Save inspection photos and videos to 8 GB of built-in storage and review them later."
           }
         },
         "sell_points_rH3fVG": {
