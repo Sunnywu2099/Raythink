@@ -589,7 +589,8 @@
           "settings": {
             "image_desktop": "shopify://shop_images/Frame_2117130442.png",
             "image_mobile": "shopify://shop_images/Group_2085661237.png",
-            "note": "*Note: Windows Compatible Only"
+            "note": "*Note: Windows Compatible Only",
+            "note_color": "#9DA6B3"
           }
         }
       },
