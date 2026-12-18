@@ -592,7 +592,7 @@
       ],
       "name": "rt-banner-full-width",
       "settings": {
-        "background_color": "#ffffff",
+        "background_color": "{{ settings.color_palette.foreground }}",
         "banner_desktop": "shopify://shop_images/Frame_2117130540_1.png",
         "banner_mobile": "shopify://shop_images/Frame_2117130591_04830fd2-f5bc-4a75-bc7f-0014cedd3324.png",
         "text_position": "left",
