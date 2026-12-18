@@ -658,88 +658,6 @@
         "padding_bottom_desktop": 0
       }
     },
-    "rt_text_with_image_2_kYXWfV": {
-      "type": "rt-text-with-image-2",
-      "blocks": {
-        "title_efmpiy": {
-          "type": "title",
-          "settings": {
-            "text_color": "{{ settings.color_palette.foreground }}",
-            "text": "Built To Last"
-          }
-        },
-        "description_xyWhA7": {
-          "type": "description",
-          "settings": {
-            "text_color": "#595959",
-            "text": "IP54 protection, 6.6ft drop resistance,and tripod mounting for reliable field inspections."
-          }
-        },
-        "image_block_Aa9APb": {
-          "type": "image_block",
-          "settings": {
-            "image": "shopify://shop_images/Built_to_last_PC.png",
-            "image_mobile": "shopify://shop_images/Built_to_last_MO.png"
-          }
-        }
-      },
-      "block_order": [
-        "title_efmpiy",
-        "description_xyWhA7",
-        "image_block_Aa9APb"
-      ],
-      "name": "rt-text-with-image-2",
-      "settings": {
-        "background_color": "#f5f6fc",
-        "image_position": "left",
-        "text_align": "left",
-        "padding_top_mobile": 96,
-        "padding_bottom_mobile": 96,
-        "padding_top_desktop": 160,
-        "padding_bottom_desktop": 160
-      }
-    },
-    "rt_text_with_image_2_6kf7tU": {
-      "type": "rt-text-with-image-2",
-      "blocks": {
-        "title_BWXMn8": {
-          "type": "title",
-          "settings": {
-            "text_color": "{{ settings.color_palette.foreground }}",
-            "text": "Large Storage Capacity"
-          }
-        },
-        "description_CUHYwz": {
-          "type": "description",
-          "settings": {
-            "text_color": "#595959",
-            "text": "16GB built-in storage keeps thousands of thermal images and videos ready for review and analysis."
-          }
-        },
-        "image_block_i6XTMC": {
-          "type": "image_block",
-          "settings": {
-            "image": "shopify://shop_images/16_GB_Capacity.png",
-            "image_mobile": "shopify://shop_images/16_GB_Capacity_MO.png"
-          }
-        }
-      },
-      "block_order": [
-        "title_BWXMn8",
-        "description_CUHYwz",
-        "image_block_i6XTMC"
-      ],
-      "name": "rt-text-with-image-2",
-      "settings": {
-        "background_color": "#f5f6fc",
-        "image_position": "right",
-        "text_align": "left",
-        "padding_top_mobile": 0,
-        "padding_bottom_mobile": 96,
-        "padding_top_desktop": 0,
-        "padding_bottom_desktop": 160
-      }
-    },
     "rt_banner_full_width_zpVHrn": {
       "type": "rt-banner-full-width",
       "blocks": {
@@ -1199,8 +1117,6 @@
     "rt_toggle_img_xAYA7m",
     "rt_banner_full_width_eYYff4",
     "rt_banner_full_width_WHMPDi",
-    "rt_text_with_image_2_kYXWfV",
-    "rt_text_with_image_2_6kf7tU",
     "rt_banner_full_width_zpVHrn",
     "rt_grid_p8xYMw",
     "rt_whatsinbox_DEYP9w",
