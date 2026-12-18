@@ -507,6 +507,58 @@
         "padding_bottom_desktop": 160
       }
     },
+    "rt_banner_full_width_zpVHrn": {
+      "type": "rt-banner-full-width",
+      "blocks": {
+        "title_aHXRfQ": {
+          "type": "title",
+          "settings": {
+            "text_color": "{{ settings.color_palette.background }}",
+            "text_color_mobile": "#ffffff",
+            "text": "Save Your Findings as You Go"
+          }
+        },
+        "description_PXjYUR": {
+          "type": "description",
+          "settings": {
+            "text_color": "#a6a6a6",
+            "text_color_mobile": "#a6a6a6",
+            "text": "Save inspection photos and videos to 8 GB of built-in storage and review them later."
+          }
+        },
+        "sell_points_rH3fVG": {
+          "type": "sell_points",
+          "settings": {
+            "icon_1": "shopify://shop_images/Frame_2117130628_4e749841-a62f-4887-91d3-eb3e49c1ed76.png",
+            "title_1": "2750mAh",
+            "text_1": "Lithium Battery",
+            "icon_2": "shopify://shop_images/Frame_2117130628_70831112-c8c6-40c5-a2e9-87ebfabf520d.png",
+            "title_2": "9 Hours",
+            "text_2": "Thermal Imaging + NUR Mode",
+            "title_3": "",
+            "text_3": ""
+          }
+        }
+      },
+      "block_order": [
+        "title_aHXRfQ",
+        "description_PXjYUR",
+        "sell_points_rH3fVG"
+      ],
+      "name": "rt-banner-full-width",
+      "settings": {
+        "background_color": "#ffffff",
+        "banner_desktop": "shopify://shop_images/Frame_2117130538_e6903ab4-0ac4-4fec-b258-5f92a4d385ef.png",
+        "banner_mobile": "shopify://shop_images/Frame_2117130591_04830fd2-f5bc-4a75-bc7f-0014cedd3324.png",
+        "text_position": "left",
+        "text_align": "left",
+        "text_align_mobile": "left",
+        "padding_top_mobile": 0,
+        "padding_bottom_mobile": 0,
+        "padding_top_desktop": 0,
+        "padding_bottom_desktop": 0
+      }
+    },
     "rt_toggle_img_xAYA7m": {
       "type": "rt-toggle-img",
       "blocks": {
@@ -653,58 +705,6 @@
         "text_position": "left",
         "text_align": "left",
         "text_align_mobile": "center",
-        "padding_top_mobile": 0,
-        "padding_bottom_mobile": 0,
-        "padding_top_desktop": 0,
-        "padding_bottom_desktop": 0
-      }
-    },
-    "rt_banner_full_width_zpVHrn": {
-      "type": "rt-banner-full-width",
-      "blocks": {
-        "title_aHXRfQ": {
-          "type": "title",
-          "settings": {
-            "text_color": "{{ settings.color_palette.background }}",
-            "text_color_mobile": "#ffffff",
-            "text": "Save Your Findings as You Go"
-          }
-        },
-        "description_PXjYUR": {
-          "type": "description",
-          "settings": {
-            "text_color": "#a6a6a6",
-            "text_color_mobile": "#a6a6a6",
-            "text": "Save inspection photos and videos to 8 GB of built-in storage and review them later."
-          }
-        },
-        "sell_points_rH3fVG": {
-          "type": "sell_points",
-          "settings": {
-            "icon_1": "shopify://shop_images/Frame_2117130628_4e749841-a62f-4887-91d3-eb3e49c1ed76.png",
-            "title_1": "2750mAh",
-            "text_1": "Lithium Battery",
-            "icon_2": "shopify://shop_images/Frame_2117130628_70831112-c8c6-40c5-a2e9-87ebfabf520d.png",
-            "title_2": "9 Hours",
-            "text_2": "Thermal Imaging + NUR Mode",
-            "title_3": "",
-            "text_3": ""
-          }
-        }
-      },
-      "block_order": [
-        "title_aHXRfQ",
-        "description_PXjYUR",
-        "sell_points_rH3fVG"
-      ],
-      "name": "rt-banner-full-width",
-      "settings": {
-        "background_color": "#ffffff",
-        "banner_desktop": "shopify://shop_images/Frame_2117130538_e6903ab4-0ac4-4fec-b258-5f92a4d385ef.png",
-        "banner_mobile": "shopify://shop_images/Frame_2117130591_04830fd2-f5bc-4a75-bc7f-0014cedd3324.png",
-        "text_position": "left",
-        "text_align": "left",
-        "text_align_mobile": "left",
         "padding_top_mobile": 0,
         "padding_bottom_mobile": 0,
         "padding_top_desktop": 0,
@@ -1115,10 +1115,10 @@
     "rt_text_with_image_2_nQ9JHk",
     "rt_text_with_image_2_BDftf4",
     "rt_icons_with_text_gjiinE",
+    "rt_banner_full_width_zpVHrn",
     "rt_toggle_img_xAYA7m",
     "rt_banner_full_width_eYYff4",
     "rt_banner_full_width_WHMPDi",
-    "rt_banner_full_width_zpVHrn",
     "rt_grid_p8xYMw",
     "rt_whatsinbox_DEYP9w",
     "rt_specification",
