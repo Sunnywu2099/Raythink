@@ -799,7 +799,7 @@
         "title_yt8FiJ": {
           "type": "title",
           "settings": {
-            "text_color": "{{ settings.color_palette.foreground }}",
+            "text_color": "{{ settings.color_palette.background }}",
             "text": "6 Thermal Palettes for Different Scenarios"
           }
         },
@@ -826,8 +826,8 @@
       ],
       "name": "rt-grid",
       "settings": {
-        "background_color": "#f5f6fc",
-        "padding_top_mobile": 96,
+        "background_color": "{{ settings.color_palette.foreground }}",
+        "padding_top_mobile": 80,
         "padding_bottom_mobile": 80,
         "padding_top_desktop": 160,
         "padding_bottom_desktop": 120
