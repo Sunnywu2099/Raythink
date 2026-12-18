@@ -827,9 +827,9 @@
       "name": "rt-grid",
       "settings": {
         "background_color": "{{ settings.color_palette.foreground }}",
-        "padding_top_mobile": 80,
+        "padding_top_mobile": 0,
         "padding_bottom_mobile": 80,
-        "padding_top_desktop": 160,
+        "padding_top_desktop": 0,
         "padding_bottom_desktop": 120
       }
     },
